@@ -14,4 +14,4 @@ Welcome to the Project-1 wiki!
 ### Jan Neto Llorens
 
 ### Adrià Pons Mensa
-
+![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/adriapons_photo.jpg)
