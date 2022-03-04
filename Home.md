@@ -3,6 +3,7 @@ Welcome to the Project-1 wiki!
 # Windjammers
 
 ## IWHS Team
+![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/TeamPhotoIWHS.png)
 
 ### Arnau Jiménez Gallego
 
