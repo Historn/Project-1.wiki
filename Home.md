@@ -1,6 +1,12 @@
-Welcome to the Project-1 wiki!
+Welcome to the IWasHidingStudio Project I wiki!
 
 # Windjammers
+Windjammers, also known as Flying Power Disk, is an arcade sports game, in which the main objective of it is to win your opponent in a head-to-head flying disk match. Windjammers is based on classic volleyball/handball matches but adds a frenetic point of view when playing it due to its special features such as the goals, score points, unique characters, special courts, and lots of more details you will discover if you play it!
+
+![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/Windjammers_arcade_flyer.jpg)
+![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/flyingPoweDisk_cover.png)
+![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/windjammers_photo.jpg)
+
 
 ## IWHS Team
 ![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/TeamPhotoIWHS.png)
