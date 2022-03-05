@@ -50,5 +50,3 @@ Windjammers, also known as Flying Power Disk, is an arcade sports game, in which
 
 
 ***
-
-[next](https://github.com/Historn/Project-1/wiki/1.-General-analysis)
