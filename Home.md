@@ -16,7 +16,7 @@ Windjammers, also known as Flying Power Disk, is an arcade sports game, in which
 [Github account](https://github.com/Historn)
 
 ### Art/Design: Rylan Graham
-![]()
+![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/rylangraham_photo.jpg)
 
 [Github account](https://github.com/RylanJGraham)
 
