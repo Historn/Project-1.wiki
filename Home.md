@@ -50,3 +50,5 @@ Windjammers, also known as Flying Power Disk, is an arcade sports game, in which
 
 
 ***
+
+> We don't own any of the information or images of this wiki. Windjammers and all of the content used for the wiki is the property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
