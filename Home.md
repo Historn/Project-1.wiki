@@ -28,7 +28,7 @@ Windjammers, also known as Flying Power Disk, is an arcade sports game, in which
 [Github account](https://github.com/JoeyCM)
 
 ### Jan Neto Llorens
-![]()
+![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/janneto_photo.png)
 
 [Github account](https://github.com/JanNetoLlorens)
 
