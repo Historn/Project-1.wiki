@@ -10,29 +10,28 @@ Windjammers, also known as Flying Power Disk, is an arcade sports game, in which
 ## IWHS Team
 ![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/TeamPhotoIWHS.png)
 
-### Arnau Jiménez Gallego
+### Code: Arnau Jiménez Gallego
 ![]()
 
 [Github account](https://github.com/Historn)
 
-### Rylan Graham
+### Art/Design: Rylan Graham
 ![]()
 
 [Github account](https://github.com/RylanJGraham)
 
-### Joel Chaves Moreno
-
+### Q&A: Joel Chaves Moreno
 
 
 
 [Github account](https://github.com/JoeyCM)
 
-### Jan Neto Llorens
+### Management: Jan Neto Llorens
 ![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/janneto_photo.png)
 
 [Github account](https://github.com/JanNetoLlorens)
 
-### Adrià Pons Mensa
+### Code: Adrià Pons Mensa
 ![](https://github.com/Historn/Project-1/blob/master/Images/0_Home/adriapons_photo.jpg)
 
 [Github account](https://github.com/AdriaPm)
